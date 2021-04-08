@@ -1,3 +1,4 @@
+![](https://i.imgur.com/rN6UZOq.png)
 # How to install Curse's RP Addon
 ## Singleplayer Worlds
 1. You can find the latest version of the pack on the [releases page](https://github.com/coopersully/rp-addon/releases).
